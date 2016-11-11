@@ -19,6 +19,10 @@ Latest download the latest release here: [Sketch-EQ Releases Package](https://gi
 
 ## Installing OpenCV Libraries
 
+If you do not have XCode installed, please use the following tutorial to do so before continuing:
+
+[XCode Installation] (http://railsapps.github.io/xcode-command-line-tools.html)
+
 Next, you need to install the required OpenCV libraries.
 
 Open up a shell terminal on your local machine
