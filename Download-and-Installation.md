@@ -31,7 +31,7 @@ Install numpy with the following command:
 
 `brew link numpy`
 
-_NOTE: If you receieve an error with the phrase Could not symlink bin/f2py , installing using the following command: `brew link --overwrite numpy`_
+_NOTE: If you receieve an error with the phrase `Could not symlink bin/f2py` , installing using the following command instead: `brew link --overwrite numpy`_
 
 Install OpenCV with the following two commands:
 
