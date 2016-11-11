@@ -11,10 +11,30 @@ At the present time, SketchEQ only works successfully when the following conditi
 * You have a colored chain, or some similar "drawing" device
 
 
-## Installation
+## Installing SketchEQ
 
 First, download and install the SketchEQ pkg file.
 
 Latest download the latest release here: [Sketch-EQ Releases Package](https://github.com/aaronkarp123/SketchEQ/releases/tag/alpha)
 
-Next, download and install OpenCV libraries using the following directions:
+## Installing OpenCV Libraries
+
+Next, you need to install the required OpenCV libraries.
+
+Open up a shell terminal on your local machine
+
+Install Homebrew with the following command:
+
+'/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"'
+
+Install numpy with the following command:
+
+'brew link numpy'
+
+_NOTE: If you receieve an error with the phrase Could not symlink bin/f2py , installing using the following command: 'brew link --overwrite numpy'_
+
+Install OpenCV with the following two commands:
+
+'brew tap homebrew/science'
+
+'brew install opencv'
