@@ -11,3 +11,7 @@ SketchEQ was created to aid visually impaired musicians and producers to intuiti
 ## How do I get SketchEQ?
 
 Find the installation instructions here: [Installation Page] (https://github.com/aaronkarp123/SketchEQ/wiki/Download-and-Installation)
+
+## Questions or Comments?
+
+If you have any feedback or would like to know more, you can contact the author of this project at aaronkarp123 [at] gmail.com
