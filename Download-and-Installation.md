@@ -25,16 +25,16 @@ Open up a shell terminal on your local machine
 
 Install Homebrew with the following command:
 
-'/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"'
+`/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 
 Install numpy with the following command:
 
-'brew link numpy'
+`brew link numpy`
 
-_NOTE: If you receieve an error with the phrase Could not symlink bin/f2py , installing using the following command: 'brew link --overwrite numpy'_
+_NOTE: If you receieve an error with the phrase Could not symlink bin/f2py , installing using the following command: `brew link --overwrite numpy`_
 
 Install OpenCV with the following two commands:
 
-'brew tap homebrew/science'
+`brew tap homebrew/science`
 
-'brew install opencv'
+`brew install opencv`
