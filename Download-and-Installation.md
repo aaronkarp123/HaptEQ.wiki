@@ -44,3 +44,5 @@ Install OpenCV with the following two commands:
 `brew tap homebrew/science`
 
 `brew install opencv`
+
+Now you're good to go! Head on over to the [Usage page](https://github.com/aaronkarp123/SketchEQ/wiki/Usage) to see how to run the program.
