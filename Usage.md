@@ -8,7 +8,9 @@ Now that you have SketchEQ and all of its dependencies installed, it's time to g
 
 From the overhead __Live__ menu, select __Preferences__.
 
-In the __File/Folder__ tab, hit the __Rescan__ button in the __Plug-in Sources__ menu.
+In the __File/Folder__ tab, hit the __Rescan__ button in the __Plug-in Sources__ menu as seen below.
+
+![](SketchEQ/Untitled-1.png)
 
 Your Plug-in should now be ready to use!
 
