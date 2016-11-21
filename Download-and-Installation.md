@@ -31,7 +31,9 @@ Install Homebrew with the following command:
 
 `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 
-Install numpy with the following command:
+Install and link numpy with the following commands:
+
+`pip install numpy`
 
 `brew link numpy`
 
