@@ -1,21 +1,21 @@
-Below are the instructions for downloading and installing the SketchEQ plugin.
+Below are the instructions for downloading and installing the HaptEQ plugin.
 
 ## Before Installation...
 
-At the present time, SketchEQ only installs when the following condition(s) are satisfied:
+At the present time, HaptEQ only installs when the following condition(s) are satisfied:
 * You are running MacOS 10.5 or higher
 
-At the present time, SketchEQ only works successfully when the following condition(s) are satisfied:
+At the present time, HaptEQ only works successfully when the following condition(s) are satisfied:
 * You have an external webcam
 * You have a flat white matte board that covers the entire webcam screen area
 * You have a colored chain, or some similar "drawing" device
 
 
-## Installing SketchEQ
+## Installing HaptEQ
 
-First, download and install the SketchEQ pkg file.
+First, download and install the HaptEQ pkg file.
 
-Latest download the latest release here: [Sketch-EQ Releases Package](https://github.com/aaronkarp123/SketchEQ/releases/tag/alpha)
+Latest download the latest release here: [HaptEQ Releases Package](https://github.com/aaronkarp123/HaptEQ/releases/tag/alpha)
 
 ## Installing OpenCV Libraries
 
@@ -45,4 +45,4 @@ Install OpenCV with the following two commands:
 
 `brew install opencv`
 
-Now you're good to go! Head on over to the [Usage page](https://github.com/aaronkarp123/SketchEQ/wiki/Usage) to see how to run the program.
+Now you're good to go! Head on over to the [Usage page](https://github.com/aaronkarp123/HaptEQ/wiki/Usage) to see how to run the program.
