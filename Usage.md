@@ -1,8 +1,8 @@
-## How to Use SketchEQ
+## How to Use HaptEQ
 
-Now that you have SketchEQ and all of its dependencies installed, it's time to give it a try!
+Now that you have HaptEQ and all of its dependencies installed, it's time to give it a try!
 
-**NOTE: In its present state, SketchEQ has only been fully tested with Ableton Live 9. These instructions are only meant to be used with Ableton Live 9.**
+**NOTE: In its present state, HaptEQ has only been fully tested with Ableton Live 9. These instructions are only meant to be used with Ableton Live 9.**
 
 ### First Time Instructions
 
@@ -10,7 +10,7 @@ From the overhead __Live__ menu, select __Preferences__.
 
 In the __File/Folder__ tab, hit the __Rescan__ button in the __Plug-in Sources__ menu as seen below.
 
-![](https://github.com/aaronkarp123/SketchEQ/blob/master/Untitled-1.png)
+![](https://github.com/aaronkarp123/HaptEQ/blob/master/Untitled-1.png)
 
 Your Plug-in should now be ready to use!
 
@@ -18,7 +18,7 @@ Your Plug-in should now be ready to use!
 
 Select __Plug-ins__ from the left-hand __Categories__ menu.
 
-Navigate to the Plug-in titled __Sketch-EQ__.
+Navigate to the Plug-in titled __HaptEQ__.
 
 Select and drag the Plug-in to the effects pane of your desired track.
 
