@@ -12,7 +12,9 @@ See a demo vide here: [demo video] (http://www.aaronmkarp.com/hapteq)
 
 ## How do I get HaptEQ?
 
-Find the installation instructions here: [Installation Page] (https://github.com/aaronkarp123/HaptEQ/wiki/Download-and-Installation)
+Find the physical parts list and setup instructions here: [Setup] (https://github.com/aaronkarp123/HaptEQ/wiki/Setup)
+
+Find the software installation instructions here: [Installation Page] (https://github.com/aaronkarp123/HaptEQ/wiki/Download-and-Installation)
 
 Find usage instructions here: [Usage page] (https://github.com/aaronkarp123/HaptEQ/wiki/Usage)
 
