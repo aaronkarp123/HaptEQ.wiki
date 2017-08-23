@@ -8,7 +8,7 @@ HaptEQ is a haptic method of creating complex graphs and reading them into a com
 
 HaptEQ was created to aid visually impaired musicians and producers to intuitively create EQ input in a method that has previously been unavailable to them. Additionally, this tool has proven to be useful and fun for sighted users, and has possible applications in education for teaching about frequencies and equalizers.
 
-See a demo vide here: [demo video](http://www.aaronmkarp.com/hapteq)
+See a demo video here: [demo video](http://www.aaronmkarp.com/hapteq)
 
 ## How do I get HaptEQ?
 
