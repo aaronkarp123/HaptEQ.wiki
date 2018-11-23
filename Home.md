@@ -2,7 +2,7 @@ Welcome to the HaptEQ wiki!
 
 ## What is HaptEQ?
 
-HaptEQ is a research project conducted by [Aaron Karp](http://aaronmkarp.com) in Northwestern's [Interactive Audio Lab](http://music.eecs.northwestern.edu/) under the mentorship of Dr. Bryan Pardo.
+HaptEQ is a research project conducted by [Aaron Karp](http://aaronmkarp.com) in Northwestern's [Interactive Audio Lab](http://music.eecs.northwestern.edu/) under the mentorship of Dr. Bryan Pardo. HaptEQ was accepted and presented at the 2017 Audio Mostly Conference in London, and can be found here: [paper link](https://dl.acm.org/citation.cfm?doid=3123514.3123531).
 
 HaptEQ is a haptic method of creating complex graphs and reading them into a computer program. This implementation, which is designed as a demonstration of the capabilities of the system as a generic tool, allows users to draw graphs which are used as live input to an equalizer DAW plugin. The physical system consists of a usb camera attached to a magnetic board. On this board rests a thin metal chain. This chain can be freely manipulated and it represents the shape read in by the camera.
 
