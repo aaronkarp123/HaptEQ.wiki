@@ -20,4 +20,4 @@ Find usage instructions here: [Usage](https://github.com/aaronkarp123/HaptEQ/wik
 
 ## Questions or Comments?
 
-If you have any feedback or would like to know more, you can contact the author of this project at aaronkarp123 [at] gmail.com
+If you have any feedback or would like to know more, you can contact the author of this project at aaronkarp123 [at] gmail [dot] com
